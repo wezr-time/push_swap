@@ -6,7 +6,7 @@
 /*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 09:57:48 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/28 08:29:53 by ymoubtas         ###   ########.fr       */
+/*   Updated: 2026/12/01 17:10:02 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ int	main(int ac, char **av)
 	stack_a = NULL;
 	flags = (t_flags){0};
 	if (ac <= 1)
-		return (0);
+		return (1);
 	ft_flags(ac, av, &flags, &i);
 	ft_stack_fill(&stack_a, ac, av, i);
 	ft_dup_nbr(&stack_a);

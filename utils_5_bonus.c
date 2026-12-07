@@ -6,11 +6,11 @@
 /*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 17:13:16 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/28 08:21:03 by ymoubtas         ###   ########.fr       */
+/*   Updated: 2026/11/30 16:36:53 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "checker.h"
+#include "checker_bonus.h"
 
 void	ft_set_index(t_list *a)
 {

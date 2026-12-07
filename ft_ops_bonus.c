@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_ops_bonus.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mamehri <mamehri@student.1337.ma>          +#+  +:+       +#+        */
+/*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 17:17:54 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/27 18:50:50 by mamehri          ###   ########.fr       */
+/*   Updated: 2026/11/30 16:35:28 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "checker.h"
+#include "checker_bonus.h"
 
 static int	is_valid_op(char *s, char *op)
 {

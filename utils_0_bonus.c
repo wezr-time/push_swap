@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   utils_0_bonus.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mamehri <mamehri@student.1337.ma>          +#+  +:+       +#+        */
+/*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 17:21:47 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/27 17:22:36 by mamehri          ###   ########.fr       */
+/*   Updated: 2026/11/30 16:36:32 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "checker.h"
+#include "checker_bonus.h"
 
 t_ops_list	*bonus_lstnew(char *op)
 {

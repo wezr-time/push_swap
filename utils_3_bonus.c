@@ -6,11 +6,11 @@
 /*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 14:58:14 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/27 11:23:36 by ymoubtas         ###   ########.fr       */
+/*   Updated: 2026/11/30 16:36:46 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "checker.h"
+#include "checker_bonus.h"
 
 int	ft_putstr_fd(char *s, int fd)
 {

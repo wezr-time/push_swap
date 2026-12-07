@@ -17,9 +17,9 @@ SRCS		= push_swap.c \
 			utils_4.c \
 			utils_5.c \
 
-SRCS_BNS	= checker.c \
-			get_next_line.c \
-			get_next_line_utils.c \
+SRCS_BNS	= checker_bonus.c \
+			get_next_line_bonus.c \
+			get_next_line_utils_bonus.c \
 			ft_dprintf_bonus.c \
 			ft_push_bonus.c \
 			ft_swap_bonus.c \
@@ -43,7 +43,7 @@ CFLAGS		= -Wall -Wextra -Werror
 RM			= rm -f
 
 HEADER		= push_swap.h
-HEADER_BNS	= checker.h
+HEADER_BNS	= checker_bonus.h
 
 OBJ			= $(SRCS:.c=.o)
 OBJ_BNS		= $(SRCS_BNS:.c=.o)
@@ -58,7 +58,10 @@ bonus: $(NAME_BNS)
 $(NAME_BNS): $(OBJ_BNS)
 	@$(CC) $(CFLAGS) $^ -o $@
 
-%.o: %.c $(HEADER) $(HEADER_BNS)
+$(OBJ): %.o: %.c $(HEADER_BNS)
+	@$(CC) $(CFLAGS) -c $< -o $@
+
+$(OBJ_BNS): %.o: %.c $(HEADER) 
 	@$(CC) $(CFLAGS) -c $< -o $@
 
 clean:

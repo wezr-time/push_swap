@@ -6,11 +6,11 @@
 /*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 17:31:36 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/27 11:31:10 by ymoubtas         ###   ########.fr       */
+/*   Updated: 2026/11/30 16:35:09 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "checker.h"
+#include "checker_bonus.h"
 
 static void	ft_clean(char **splitted)
 {

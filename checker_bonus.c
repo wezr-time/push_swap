@@ -6,11 +6,11 @@
 /*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 14:27:08 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/28 08:19:58 by ymoubtas         ###   ########.fr       */
+/*   Updated: 2026/11/30 16:31:09 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "checker.h"
+#include "checker_bonus.h"
 
 static void	ft_read_ops(t_list **a, t_ops_list **op)
 {

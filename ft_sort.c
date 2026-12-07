@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_sort.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ymoubtas <ymoubtas@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 10:12:38 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/27 16:10:09 by ymoubtas         ###   ########.fr       */
+/*   Updated: 2026/12/02 07:40:03 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -95,8 +95,6 @@ void	ft_sort(t_list **a, t_flags *flags)
 	b = NULL;
 	ops = (t_count){0};
 	ops.disorder = ft_disorder(*a);
-	if (flags->simple || flags->medium || flags->complex)
-		flags->adaptive = 0;
 	if (flags->simple)
 		selection_sort(a, &b, &ops);
 	else if (flags->medium)

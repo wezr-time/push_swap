@@ -6,11 +6,11 @@
 /*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 11:26:39 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/27 11:23:24 by ymoubtas         ###   ########.fr       */
+/*   Updated: 2026/11/30 16:36:38 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "checker.h"
+#include "checker_bonus.h"
 
 int	is_sort(t_list *head)
 {

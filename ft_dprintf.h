@@ -6,7 +6,7 @@
 /*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 11:52:10 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/27 09:24:35 by ymoubtas         ###   ########.fr       */
+/*   Updated: 2026/12/02 07:44:15 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,6 @@
 
 # include <unistd.h>
 # include <stdarg.h>
-# include <stdint.h>
 
 int	ft_dprintf(int fd, const char *f, ...);
 int	ft_printchar(int fd, int c);

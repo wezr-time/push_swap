@@ -1,17 +1,17 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   get_next_line_utils.c                              :+:      :+:    :+:   */
+/*   get_next_line_utils_bonus.c                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: ymoubtas <ymoubtas@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 06:11:31 by mamehri           #+#    #+#             */
-/*   Updated: 2026/11/27 11:03:24 by ymoubtas         ###   ########.fr       */
+/*   Updated: 2026/11/30 16:33:15 by ymoubtas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "get_next_line.h"
-#include "checker.h"
+#include "get_next_line_bonus.h"
+#include "checker_bonus.h"
 
 int	ft_is_newline(char c)
 {
